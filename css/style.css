@@ -15,7 +15,6 @@ h1,h2,h3{font-family:var(--hd);font-style:italic;font-weight:900;line-height:1.0
 .cart{position:relative;background:var(--cd);border:1px solid var(--ln);border-radius:12px;width:46px;height:44px;cursor:pointer;display:grid;place-items:center;color:var(--tx)}
 .cart svg{width:21px;height:21px}
 .cart i{position:absolute;top:-6px;right:-6px;background:var(--pk);color:#fff;font:700 .75rem var(--bd);border-radius:99px;min-width:20px;padding:0 5px;font-style:normal;text-align:center}
-.note{background:#1a1420;color:var(--mu);font-size:.85rem;text-align:center;padding:.4rem 1rem}
 .shipbar{background:#17121f;border-bottom:1px solid var(--ln);padding:.5rem 0;font-size:.85rem;color:var(--gr)}
 .shipbar .wrap{display:grid;gap:.4rem}.shipbar .bar2{width:0;transition:width .3s}
 .hero{--ban:url("url("../assets/images/loja.webp")");background:linear-gradient(90deg,#000 15%,#000a 60%,#0003),var(--ban) center/cover;padding:4rem 0}
